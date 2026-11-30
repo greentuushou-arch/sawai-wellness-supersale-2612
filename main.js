@@ -70,7 +70,7 @@
   }
 
   var stages = Array.prototype.slice.call(document.querySelectorAll('[data-stage]'));
-  var areas = { half: document.getElementById('half'), lineup: document.getElementById('lineup'), otoku: document.getElementById('otoku') };
+  var areas = { sale: document.getElementById('sale'), lineup: document.getElementById('lineup'), otoku: document.getElementById('otoku') };
   var pds = document.querySelector('.pds');
 
   function onScroll() {
@@ -84,7 +84,7 @@
     show(key);
 
     var nav = '';
-    if (inView(areas.half, line)) nav = 'half';
+    if (inView(areas.sale, line)) nav = 'sale';
     else if (inView(areas.lineup, line) || inView(pds, line)) nav = 'lineup';
     else if (inView(areas.otoku, line)) nav = 'otoku';
     markNav(nav);
