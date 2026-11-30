@@ -293,3 +293,12 @@ ul{list-style:none}
   .idx4 span{font-size:15px}
   .sizes s{font-size:14px}
 }
+
+/* v4: お得情報は左パネル(緑)とつながらないようベージュのギンガムに */
+.gingham-b{background-color:#efe3d1;background-image:
+  repeating-linear-gradient(90deg,rgba(140,98,60,.12) 0 22px,transparent 22px 44px),
+  repeating-linear-gradient(0deg,rgba(140,98,60,.12) 0 22px,transparent 22px 44px)}
+.otoku.gingham-b{color:var(--ink)}
+.otoku.gingham-b .eyebrow{color:var(--green)}
+.otoku.gingham-b .h2{color:var(--ink)}
+.otoku.gingham-b .ticket,.otoku.gingham-b .entry{background:#fff;box-shadow:0 0 0 1px rgba(140,98,60,.18)}
