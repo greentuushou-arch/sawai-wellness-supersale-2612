@@ -10,118 +10,122 @@
 :root{--cream:#fbf7f1;--coral:#ef8e86;--coral-d:#cf5f56;--green-d:#1f5b4d;--ink:#3a2c24;--price:#cf4a41;
   --num:"Jost",sans-serif;--sans:"Noto Sans JP",sans-serif}
 *{margin:0;padding:0;box-sizing:border-box}
-html,body{background:var(--coral)}
+html,body{background:var(--cream)}
 i{font-style:normal}
-.bn{position:relative;overflow:hidden;background:var(--coral);color:var(--green-d);font-family:var(--sans);font-weight:700}
-.gingham{background-color:var(--green-d);background-image:
-  repeating-linear-gradient(90deg,rgba(255,255,255,.085) 0 var(--g),transparent var(--g) calc(var(--g)*2)),
-  repeating-linear-gradient(0deg,rgba(255,255,255,.085) 0 var(--g),transparent var(--g) calc(var(--g)*2))}
+.bn{position:relative;overflow:hidden;background:var(--cream);color:var(--ink);font-family:var(--sans);font-weight:700}
 
-/* 看板 */
-.ttl{line-height:1;text-align:center;white-space:nowrap}
-.ttl .r1{display:flex;align-items:baseline;justify-content:center;gap:.06em;letter-spacing:.04em}
-.ttl .r1 .j{font-family:var(--num);font-weight:500;letter-spacing:0}
-.ttl .r2{display:block;font-family:var(--num);font-weight:500;line-height:.84;letter-spacing:-.02em;color:#fff}
+/* 写真(額なしで大きく) */
+.photo{position:absolute;overflow:hidden}
+.photo img{display:block;width:100%;height:100%;object-fit:cover}
+/* 写真と文字の境目に細いギンガム */
+.gg{position:absolute;background-color:var(--green-d);background-image:
+  repeating-linear-gradient(90deg,rgba(255,255,255,.14) 0 var(--g),transparent var(--g) calc(var(--g)*2)),
+  repeating-linear-gradient(0deg,rgba(255,255,255,.14) 0 var(--g),transparent var(--g) calc(var(--g)*2))}
 
-.date{display:flex;align-items:center;justify-content:center;font-weight:500;line-height:1;white-space:nowrap;color:var(--green-d)}
+/* 文字 */
+.txt{position:absolute;display:flex;flex-direction:column}
+.lock{display:flex;align-items:baseline;white-space:nowrap;line-height:1;color:var(--green-d);letter-spacing:.04em}
+.lock .j{font-family:var(--num);font-weight:500;letter-spacing:0}
+.lock .sale{font-family:var(--num);font-weight:500;letter-spacing:0;color:var(--coral-d);margin-left:.18em}
+.date{display:flex;align-items:center;white-space:nowrap;line-height:1;font-weight:500;color:var(--green-d)}
 .date>span{display:inline-flex;align-items:baseline}
 .date b{font-family:var(--num);font-weight:500;letter-spacing:.01em}
-.date i{margin:0 .08em}
+.date i{margin:0 .06em}
 .date svg{flex:none}
-
-/* 半額の帯 */
-.catch{background:var(--cream);color:var(--ink);display:flex;align-items:center;justify-content:center;white-space:nowrap;line-height:1}
-.catch .k{color:var(--price);letter-spacing:.02em}
-.sub{display:flex;align-items:center;justify-content:center;white-space:nowrap;line-height:1;color:var(--green-d)}
-.off{display:inline-flex;align-items:center;line-height:1;color:var(--green-d)}
+.c1{line-height:1;white-space:nowrap;letter-spacing:.06em}
+.c2{line-height:1;white-space:nowrap;color:var(--price);letter-spacing:.02em}
+.also{display:flex;align-items:center;white-space:nowrap;line-height:1}
+.also .th{display:flex;flex:none}
+.also .th img{display:block;object-fit:cover;background:#fff}
+.also .t{display:flex;flex-direction:column}
+.also .t .nm{color:var(--ink);letter-spacing:.04em}
+.off{display:inline-flex;align-items:center;line-height:1;color:var(--coral-d)}
 .off>b{font-family:var(--num);font-weight:500;font-size:1em;line-height:.8;letter-spacing:-.02em}
 .off__u{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:.04em;margin-left:.05em}
 .off__u i{display:block;line-height:.9}
 .off__u .p{font-family:var(--num);font-weight:500;font-size:.6em}
 .off__u .o{font-family:var(--num);font-weight:600;font-size:.4em;letter-spacing:.02em}
-
-/* 商品 */
-.items{position:absolute;display:flex;align-items:flex-end;justify-content:center}
-.mat{position:relative;background:#fff;flex:none}
-.mat img{display:block;width:100%;height:100%;object-fit:cover}
-.tag{position:absolute;left:50%;transform:translateX(-50%);background:var(--coral-d);color:#fff;white-space:nowrap;line-height:1;display:flex;align-items:baseline;justify-content:center}
-.tag b{font-family:var(--num);font-weight:500}
+.rule{height:2px;background:var(--green-d);opacity:.25}
 
 /* ===== 1600x900 ===== */
 .s900{width:1600px;height:900px}
-.s900 .side{position:absolute;right:0;top:0;bottom:0;width:740px;--g:26px}
-.s900 .col{position:absolute;left:40px;width:800px;top:46px;bottom:46px;display:flex;flex-direction:column;align-items:center;justify-content:space-between}
-.s900 .ttl .r1{font-size:76px}
-.s900 .ttl .r2{font-size:290px;margin-top:4px}
-.s900 .date{gap:14px;font-size:34px}
-.s900 .date b{font-size:62px}
-.s900 .date svg{width:48px;height:26px}
-.s900 .catch{width:100%;height:170px;font-size:50px;gap:10px}
-.s900 .catch .k{font-size:122px}
-.s900 .sub{gap:16px;font-size:40px}
+.s900 .photo{left:0;top:0;width:800px;height:900px}
+.s900 .gg{left:800px;top:0;width:44px;height:900px;--g:11px}
+.s900 .txt{left:900px;right:56px;top:56px;bottom:56px;justify-content:space-between}
+.s900 .lock{font-size:54px}
+.s900 .date{gap:12px;font-size:28px;margin-top:20px}
+.s900 .date b{font-size:46px}
+.s900 .date svg{width:34px;height:20px}
+.s900 .c1{font-size:62px;margin-top:auto}
+.s900 .c2{font-size:280px;margin-top:6px;margin-left:-.06em}
+.s900 .c2 small{display:none}
+.s900 .rule{margin-top:30px}
+.s900 .also{gap:24px;margin-top:30px}
+.s900 .also .th{gap:10px}
+.s900 .also .th img{width:136px;height:136px}
+.s900 .also .t{gap:10px}
+.s900 .also .t .nm{font-size:28px}
 .s900 .off{font-size:96px}
-.s900 .items{right:0;width:740px;top:0;bottom:0;flex-wrap:wrap;align-content:center;gap:56px 44px}
-.s900 .mat{padding:12px;box-shadow:16px 16px 0 var(--coral)}
-.s900 .m1{width:440px;height:440px}
-.s900 .m2,.s900 .m3{width:268px;height:268px}
-.s900 .tag{bottom:-30px;font-size:34px;padding:12px 26px}
-.s900 .m1 .tag{font-size:48px;padding:14px 40px;bottom:-36px}
-.s900 .tag b{font-size:1.25em}
 
 /* ===== 1600x311 ===== */
 .s311{width:1600px;height:311px}
-.s311 .side{position:absolute;right:0;top:0;bottom:0;width:560px;--g:18px}
-.s311 .col{position:absolute;left:34px;width:1000px;top:0;bottom:0;display:grid;grid-template-columns:330px 1fr;grid-template-rows:auto auto auto;column-gap:30px;align-content:center;row-gap:16px}
-.s311 .ttl{grid-row:1/4;align-self:center}
-.s311 .ttl .r1{font-size:40px}
-.s311 .ttl .r2{font-size:156px;margin-top:4px}
-.s311 .date{gap:10px;font-size:25px}
-.s311 .date b{font-size:44px}
-.s311 .date svg{width:34px;height:20px}
-.s311 .catch{height:102px;font-size:42px;gap:8px}
-.s311 .catch .k{font-size:84px}
-.s311 .sub{gap:12px;font-size:30px}
-.s311 .off{font-size:64px}
-.s311 .items{right:0;width:560px;top:0;bottom:0;align-items:center;gap:22px}
-.s311 .mat{padding:7px;box-shadow:8px 8px 0 var(--coral)}
-.s311 .m1{width:212px;height:212px}
-.s311 .m2,.s311 .m3{width:136px;height:136px}
-.s311 .tag{bottom:-18px;font-size:22px;padding:7px 12px}
-.s311 .m1 .tag{font-size:30px;padding:8px 24px;bottom:-20px}
-.s311 .tag b{font-size:1.2em}
+.s311 .photo{left:0;top:0;width:440px;height:311px}
+.s311 .gg{left:440px;top:0;width:24px;height:311px;--g:6px}
+.s311 .txt{left:510px;right:44px;top:40px;bottom:40px;justify-content:space-between}
+.s311 .lock{font-size:36px}
+.s311 .date{gap:10px;font-size:22px;margin-top:12px}
+.s311 .date b{font-size:34px}
+.s311 .date svg{width:26px;height:16px}
+.s311 .c1{display:none}
+.s311 .c2{font-size:112px;margin-top:auto;display:flex;align-items:baseline}
+.s311 .c2 small{font-size:38px;color:var(--ink);letter-spacing:.06em;margin-right:14px}
+.s311 .rule{display:none}
+.s311 .also{position:absolute;left:700px;right:0;top:0;bottom:0;flex-direction:column;align-items:flex-start;justify-content:space-between;padding-left:40px;border-left:2px solid rgba(31,91,77,.25)}
+.s311 .also .th{gap:10px}
+.s311 .also .th img{width:104px;height:104px}
+.s311 .also .t{flex-direction:row;align-items:center;gap:10px}
+.s311 .also .t .nm{font-size:22px;line-height:1.35}
+.s311 .off{font-size:60px}
 
 /* ===== 1200x1200 ===== */
 .s1200{width:1200px;height:1200px}
-.s1200 .side{position:absolute;left:0;right:0;bottom:0;height:430px;--g:26px}
-.s1200 .col{position:absolute;left:50px;right:50px;top:50px;height:700px;display:flex;flex-direction:column;align-items:center;justify-content:space-between}
-.s1200 .ttl .r1{font-size:84px}
-.s1200 .ttl .r2{font-size:300px;margin-top:4px}
-.s1200 .date{gap:18px;font-size:42px}
-.s1200 .date b{font-size:80px}
-.s1200 .date svg{width:50px;height:28px}
-.s1200 .catch{width:100%;height:150px;font-size:60px;gap:10px}
-.s1200 .catch .k{font-size:130px}
-.s1200 .sub{display:none}
-.s1200 .items{left:0;right:0;bottom:0;height:430px;align-items:center;gap:40px}
-.s1200 .mat{width:300px;height:300px;padding:10px;box-shadow:14px 14px 0 var(--coral)}
-.s1200 .tag{bottom:-28px;font-size:36px;padding:11px 30px}
-.s1200 .m1 .tag{font-size:44px}
-.s1200 .tag b{font-size:1.25em}
+.s1200 .photo{left:0;top:0;width:1200px;height:560px}
+.s1200 .photo img{object-position:50% 52%}
+.s1200 .gg{left:0;top:560px;width:1200px;height:36px;--g:9px}
+.s1200 .txt{left:60px;right:60px;top:636px;bottom:54px;justify-content:space-between}
+.s1200 .top{display:flex;align-items:baseline;justify-content:space-between}
+.s1200 .lock{font-size:50px}
+.s1200 .date{gap:10px;font-size:24px}
+.s1200 .date b{font-size:40px}
+.s1200 .date svg{width:30px;height:18px}
+.s1200 .c2{font-size:200px;display:flex;align-items:baseline;margin-top:10px}
+.s1200 .c2 small{font-size:60px;color:var(--ink);letter-spacing:.06em;margin-right:20px}
+.s1200 .c1{display:none}
+.s1200 .rule{margin-top:6px}
+.s1200 .also{gap:22px}
+.s1200 .also .th{gap:10px}
+.s1200 .also .th img{width:110px;height:110px}
+.s1200 .also .t{flex-direction:row;align-items:center;gap:18px}
+.s1200 .also .t .nm{font-size:30px;line-height:1.35}
+.s1200 .off{font-size:92px}
 </style>
 </head>
 <body>
 <div class="bn" id="bn">
-  <div class="side gingham"></div>
-  <div class="col">
-    <h1 class="ttl"><span class="r1"><span class="j">Rakuten</span>スーパー</span><span class="r2">SALE</span></h1>
-    <p class="date"><span><b>12/4</b><i>(金)</i><b>20:00</b></span><svg viewBox="0 0 18 10"><path d="M0 5h16M12 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg><span><b>12/11</b><i>(金)</i><b>1:59</b></span></p>
-    <p class="catch"><span>トリゴネコーヒー茶が</span><span class="k">半額</span></p>
-    <p class="sub"><span>薬膳コーヒー・コーヒー消臭袋は</span><span class="off"><b>10</b><span class="off__u"><i class="p">%</i><i class="o">OFF</i></span></span></p>
-  </div>
-  <div class="items">
-    <div class="mat m1"><img src="../images/torigonetea_fk01a.jpg" alt=""><span class="tag">半額</span></div>
-    <div class="mat m2"><img src="../images/yakuzen_fk1_1005.jpg" alt=""><span class="tag"><b>10</b>%OFF</span></div>
-    <div class="mat m3"><img src="../images/imgrc0126798343.jpg" alt=""><span class="tag"><b>10</b>%OFF</span></div>
+  <div class="photo"><img src="../images/torigonetea_fk01a.jpg" alt=""></div>
+  <div class="gg"></div>
+  <div class="txt">
+    <div class="top">
+      <p class="lock"><span class="j">Rakuten</span>スーパー<span class="sale">SALE</span></p>
+      <p class="date"><span><b>12/4</b><i>(金)</i><b>20:00</b></span><svg viewBox="0 0 18 10"><path d="M0 5h16M12 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg><span><b>12/11</b><i>(金)</i><b>1:59</b></span></p>
+    </div>
+    <p class="c1">トリゴネコーヒー茶が</p>
+    <p class="c2"><small>トリゴネコーヒー茶が</small>半額</p>
+    <div class="rule"></div>
+    <div class="also">
+      <div class="th"><img src="../images/yakuzen_fk1_1005.jpg" alt=""><img src="../images/imgrc0126798343.jpg" alt=""></div>
+      <div class="t"><span class="nm">薬膳コーヒー<br>コーヒー消臭袋は</span><span class="off"><b>10</b><span class="off__u"><i class="p">%</i><i class="o">OFF</i></span></span></div>
+    </div>
   </div>
 </div>
 <script>
