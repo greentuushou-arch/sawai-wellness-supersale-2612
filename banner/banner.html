@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>誘導バナー｜澤井珈琲ウエルネス 楽天スーパーSALE</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600&family=Noto+Sans+JP:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#fbf7f1;--coral:#ef8e86;--coral-d:#cf5f56;--green-d:#1f5b4d;--ink:#3a2c24;--price:#cf4a41;
+  --num:"Jost",sans-serif;--sans:"Noto Sans JP",sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:var(--coral)}
+i{font-style:normal}
+.bn{position:relative;overflow:hidden;background:var(--coral);color:var(--green-d);font-family:var(--sans);font-weight:700}
+.gingham{background-color:var(--green-d);background-image:
+  repeating-linear-gradient(90deg,rgba(255,255,255,.085) 0 var(--g),transparent var(--g) calc(var(--g)*2)),
+  repeating-linear-gradient(0deg,rgba(255,255,255,.085) 0 var(--g),transparent var(--g) calc(var(--g)*2))}
+
+/* 看板 */
+.ttl{line-height:1;text-align:center;white-space:nowrap}
+.ttl .r1{display:flex;align-items:baseline;justify-content:center;gap:.06em;letter-spacing:.04em}
+.ttl .r1 .j{font-family:var(--num);font-weight:500;letter-spacing:0}
+.ttl .r2{display:block;font-family:var(--num);font-weight:500;line-height:.84;letter-spacing:-.02em;color:#fff}
+
+.date{display:flex;align-items:center;justify-content:center;font-weight:500;line-height:1;white-space:nowrap;color:var(--green-d)}
+.date>span{display:inline-flex;align-items:baseline}
+.date b{font-family:var(--num);font-weight:500;letter-spacing:.01em}
+.date i{margin:0 .08em}
+.date svg{flex:none}
+
+/* 半額の帯 */
+.catch{background:var(--cream);color:var(--ink);display:flex;align-items:center;justify-content:center;white-space:nowrap;line-height:1}
+.catch .k{color:var(--price);letter-spacing:.02em}
+.sub{display:flex;align-items:center;justify-content:center;white-space:nowrap;line-height:1;color:var(--green-d)}
+.off{display:inline-flex;align-items:center;line-height:1;color:var(--green-d)}
+.off>b{font-family:var(--num);font-weight:500;font-size:1em;line-height:.8;letter-spacing:-.02em}
+.off__u{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:.04em;margin-left:.05em}
+.off__u i{display:block;line-height:.9}
+.off__u .p{font-family:var(--num);font-weight:500;font-size:.6em}
+.off__u .o{font-family:var(--num);font-weight:600;font-size:.4em;letter-spacing:.02em}
+
+/* 商品 */
+.items{position:absolute;display:flex;align-items:flex-end;justify-content:center}
+.mat{position:relative;background:#fff;flex:none}
+.mat img{display:block;width:100%;height:100%;object-fit:cover}
+.tag{position:absolute;left:50%;transform:translateX(-50%);background:var(--coral-d);color:#fff;white-space:nowrap;line-height:1;display:flex;align-items:baseline;justify-content:center}
+.tag b{font-family:var(--num);font-weight:500}
+
+/* ===== 1600x900 ===== */
+.s900{width:1600px;height:900px}
+.s900 .side{position:absolute;right:0;top:0;bottom:0;width:740px;--g:26px}
+.s900 .col{position:absolute;left:40px;width:800px;top:46px;bottom:46px;display:flex;flex-direction:column;align-items:center;justify-content:space-between}
+.s900 .ttl .r1{font-size:76px}
+.s900 .ttl .r2{font-size:290px;margin-top:4px}
+.s900 .date{gap:14px;font-size:34px}
+.s900 .date b{font-size:62px}
+.s900 .date svg{width:48px;height:26px}
+.s900 .catch{width:100%;height:170px;font-size:50px;gap:10px}
+.s900 .catch .k{font-size:122px}
+.s900 .sub{gap:16px;font-size:40px}
+.s900 .off{font-size:96px}
+.s900 .items{right:0;width:740px;top:0;bottom:0;flex-wrap:wrap;align-content:center;gap:56px 44px}
+.s900 .mat{padding:12px;box-shadow:16px 16px 0 var(--coral)}
+.s900 .m1{width:440px;height:440px}
+.s900 .m2,.s900 .m3{width:268px;height:268px}
+.s900 .tag{bottom:-30px;font-size:34px;padding:12px 26px}
+.s900 .m1 .tag{font-size:48px;padding:14px 40px;bottom:-36px}
+.s900 .tag b{font-size:1.25em}
+
+/* ===== 1600x311 ===== */
+.s311{width:1600px;height:311px}
+.s311 .side{position:absolute;right:0;top:0;bottom:0;width:560px;--g:18px}
+.s311 .col{position:absolute;left:34px;width:1000px;top:0;bottom:0;display:grid;grid-template-columns:330px 1fr;grid-template-rows:auto auto auto;column-gap:30px;align-content:center;row-gap:16px}
+.s311 .ttl{grid-row:1/4;align-self:center}
+.s311 .ttl .r1{font-size:40px}
+.s311 .ttl .r2{font-size:156px;margin-top:4px}
+.s311 .date{gap:10px;font-size:25px}
+.s311 .date b{font-size:44px}
+.s311 .date svg{width:34px;height:20px}
+.s311 .catch{height:102px;font-size:42px;gap:8px}
+.s311 .catch .k{font-size:84px}
+.s311 .sub{gap:12px;font-size:30px}
+.s311 .off{font-size:64px}
+.s311 .items{right:0;width:560px;top:0;bottom:0;align-items:center;gap:22px}
+.s311 .mat{padding:7px;box-shadow:8px 8px 0 var(--coral)}
+.s311 .m1{width:212px;height:212px}
+.s311 .m2,.s311 .m3{width:136px;height:136px}
+.s311 .tag{bottom:-18px;font-size:22px;padding:7px 12px}
+.s311 .m1 .tag{font-size:30px;padding:8px 24px;bottom:-20px}
+.s311 .tag b{font-size:1.2em}
+
+/* ===== 1200x1200 ===== */
+.s1200{width:1200px;height:1200px}
+.s1200 .side{position:absolute;left:0;right:0;bottom:0;height:430px;--g:26px}
+.s1200 .col{position:absolute;left:50px;right:50px;top:50px;height:700px;display:flex;flex-direction:column;align-items:center;justify-content:space-between}
+.s1200 .ttl .r1{font-size:84px}
+.s1200 .ttl .r2{font-size:300px;margin-top:4px}
+.s1200 .date{gap:18px;font-size:42px}
+.s1200 .date b{font-size:80px}
+.s1200 .date svg{width:50px;height:28px}
+.s1200 .catch{width:100%;height:150px;font-size:60px;gap:10px}
+.s1200 .catch .k{font-size:130px}
+.s1200 .sub{display:none}
+.s1200 .items{left:0;right:0;bottom:0;height:430px;align-items:center;gap:40px}
+.s1200 .mat{width:300px;height:300px;padding:10px;box-shadow:14px 14px 0 var(--coral)}
+.s1200 .tag{bottom:-28px;font-size:36px;padding:11px 30px}
+.s1200 .m1 .tag{font-size:44px}
+.s1200 .tag b{font-size:1.25em}
+</style>
+</head>
+<body>
+<div class="bn" id="bn">
+  <div class="side gingham"></div>
+  <div class="col">
+    <h1 class="ttl"><span class="r1"><span class="j">Rakuten</span>スーパー</span><span class="r2">SALE</span></h1>
+    <p class="date"><span><b>12/4</b><i>(金)</i><b>20:00</b></span><svg viewBox="0 0 18 10"><path d="M0 5h16M12 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg><span><b>12/11</b><i>(金)</i><b>1:59</b></span></p>
+    <p class="catch"><span>トリゴネコーヒー茶が</span><span class="k">半額</span></p>
+    <p class="sub"><span>薬膳コーヒー・コーヒー消臭袋は</span><span class="off"><b>10</b><span class="off__u"><i class="p">%</i><i class="o">OFF</i></span></span></p>
+  </div>
+  <div class="items">
+    <div class="mat m1"><img src="../images/torigonetea_fk01a.jpg" alt=""><span class="tag">半額</span></div>
+    <div class="mat m2"><img src="../images/yakuzen_fk1_1005.jpg" alt=""><span class="tag"><b>10</b>%OFF</span></div>
+    <div class="mat m3"><img src="../images/imgrc0126798343.jpg" alt=""><span class="tag"><b>10</b>%OFF</span></div>
+  </div>
+</div>
+<script>
+var s=(location.search.match(/s=(\d+)/)||[])[1]||'900';
+document.getElementById('bn').classList.add('s'+s);
+</script>
+</body>
+</html>
